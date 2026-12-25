@@ -1,0 +1,9 @@
+{
+  "title": "ACMEのご紹介 — Moving Presentation",
+  "lang": "ja",
+  "caption": "MOVING PRESENTATION",
+  "logo": "sample-logo.svg",
+  "intro_words": ["ACME", "AI", "DATA", "AGENT", "TEAM", "CLOUD", "GROWTH", "WORK"],
+  "close_words": ["AI", "DATA", "ACME", "TEAM", "GROWTH"],
+  "depth_words": ["ACME", "AI", "DATA", "TEAM", "GROWTH"]
+}
