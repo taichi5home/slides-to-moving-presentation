@@ -46,3 +46,7 @@ scripts/                      抽出・ビルド・チェック・切り抜き�
 
 サンプルに登場する会社名・ロゴ・数値はすべて説明用の架空のものです。
 All company names, logos and figures in the sample are fictional.
+
+## ライセンス / License
+
+[MIT License](LICENSE)
